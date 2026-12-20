@@ -1,0 +1,13 @@
+# Libraries imported by the notebooks. Exact versions used for the reported runs
+# should be added here (output of `pip freeze` in the Colab session).
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+pillow
+torch
+torchvision
+transformers
+open_clip_torch

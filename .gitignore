@@ -1,0 +1,22 @@
+# Data under the PhysioNet data use agreement: never commit
+*.csv
+!data/splits_ids_only.csv
+*.csv.gz
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.jpg
+*.jpeg
+*.dcm
+*.zip
+mimic-*/
+img224_shards/
+runs_*/
+# environment and notebook checkpoints
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.key
+.DS_Store
