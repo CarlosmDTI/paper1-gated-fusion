@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Neural Gated Fusion for chest radiographs and clinical context: code for 'Adaptive Multimodal Fusion in Radiology'"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/CarlosmDTI/paper1-gated-fusion"
+abstract: "Training and analysis notebooks and patient-level partition identifiers for a study comparing unimodal, late fusion, concatenation and gated fusion of chest radiographs and clinical text on MIMIC-CXR-JPG, MIMIC-IV and MIMIC-IV-ED. The MIMIC data are not redistributed."
+authors:
+  - family-names: "Moreno García"
+    given-names: "Carlos"
+    affiliation: "Universidad de Huelva"
+    email: "carlos.moreno@dti.uhu.es"
+  - family-names: "Mata Vázquez"
+    given-names: "Jacinto"
+    affiliation: "Research Group I2C, Universidad de Huelva"
+  - family-names: "Pachón Álvarez"
+    given-names: "Victoria"
+    affiliation: "Research Group I2C, Universidad de Huelva"
+keywords:
+  - multimodal learning
+  - chest radiography
+  - gated fusion
+  - MIMIC-CXR
