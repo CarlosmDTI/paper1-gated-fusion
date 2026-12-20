@@ -1,5 +1,7 @@
 # Neural Gated Fusion for chest radiographs and clinical context
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460580.svg)](https://doi.org/10.5281/zenodo.25460580)
+
 Code for the paper **"Adaptive Multimodal Fusion in Radiology: Dynamic Balancing of Visual Findings and Clinical Context"** (PLOS Digital Health, manuscript under revision).
 
 The study compares ways of combining a chest radiograph with the clinical text available when it is requested (age, sex, heart rate, oxygen saturation and clinical indication) to predict the diagnoses recorded for the hospital stay. It evaluates unimodal baselines, late fusion, early (concatenation) fusion and a gated fusion (*Neural Gated Fusion*, an adaptation of the Gated Multimodal Unit of Arevalo et al.), with 3 image encoders (ViT, ResNet50, VGG16) and 3 text encoders (ClinicalBERT, BioBERT, Biomed-RoBERTa), plus ablations, a BiomedCLIP baseline and input-degradation analyses.
@@ -40,7 +42,7 @@ See `requirements.txt`. Pretrained encoders are downloaded at run time: ViT (`go
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be completed on publication) and this repository (Zenodo DOI to be added).
+If you use this code, please cite this repository (DOI: [10.5281/zenodo.25460580](https://doi.org/10.5281/zenodo.25460580); see also `CITATION.cff`) and the paper (reference to be completed on publication).
 
 ## License
 
