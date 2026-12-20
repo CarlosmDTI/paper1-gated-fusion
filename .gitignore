@@ -20,3 +20,6 @@ __pycache__/
 .env
 *.key
 .DS_Store
+
+# Figuras para PLOS (no publicar)
+figuras_PLOS/
